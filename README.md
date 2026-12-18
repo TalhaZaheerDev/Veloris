@@ -1,4 +1,4 @@
-# Veloris - PERN E-Commerce (Assignment 03)
+# Veloris - PERN E-Commerce
 
 ## Prerequisites
 Node.js 18+, PostgreSQL 14+ (running), npm.
